@@ -1,0 +1,14 @@
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\bin\Debug\net7.0\Mobil.exe
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\bin\Debug\net7.0\Mobil.deps.json
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\bin\Debug\net7.0\Mobil.runtimeconfig.json
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\bin\Debug\net7.0\Mobil.dll
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\bin\Debug\net7.0\Mobil.pdb
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\Mobil.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\Mobil.AssemblyInfoInputs.cache
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\Mobil.AssemblyInfo.cs
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\Mobil.csproj.CoreCompileInputs.cache
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\Mobil.dll
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\refint\Mobil.dll
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\Mobil.pdb
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\Mobil.genruntimeconfig.cache
+C:\Users\irham_nrphlax\Documents\KPL\Mobil\obj\Debug\net7.0\ref\Mobil.dll
